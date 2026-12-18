@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Diamond | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="images/logo.jpg" alt="Zen Diamond logo">
+      <span>Zen Diamond</span>
+    </a>
+    <button id="menu-btn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h1>Contact Us</h1>
+
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <p class="error" id="email-error"></p>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject">
+        <p class="error" id="subject-error"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="error" id="message-error"></p>
+
+        <button type="submit" class="btn">Send</button>
+        <p id="form-success" class="success"></p>
+      </form>
+
+      <address>
+        <h2>Visit us</h2>
+        <p>Address: PUT REAL BRANCH ADDRESS HERE</p>
+        <p>Phone: PUT REAL PHONE HERE</p>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Zen Diamond. Student project.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
